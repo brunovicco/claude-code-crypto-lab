@@ -1,0 +1,2 @@
+[console_scripts]
+crypto-lab = crypto_claude_lab.cli:app

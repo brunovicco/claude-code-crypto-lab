@@ -1,0 +1,53 @@
+{
+  "assets": [
+    {
+      "symbol": "BTC",
+      "name": "Bitcoin",
+      "category": "blue_chip",
+      "volatility_score": 3,
+      "notes": "Largest cryptoasset by market recognition."
+    },
+    {
+      "symbol": "ETH",
+      "name": "Ethereum",
+      "category": "blue_chip",
+      "volatility_score": 3,
+      "notes": "Smart contract platform."
+    },
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "category": "layer_1",
+      "volatility_score": 4,
+      "notes": "Layer 1 network with higher volatility assumptions."
+    },
+    {
+      "symbol": "LINK",
+      "name": "Chainlink",
+      "category": "oracle",
+      "volatility_score": 4,
+      "notes": "Oracle network token."
+    },
+    {
+      "symbol": "UNI",
+      "name": "Uniswap",
+      "category": "defi",
+      "volatility_score": 5,
+      "notes": "DeFi governance token."
+    },
+    {
+      "symbol": "USDC",
+      "name": "USD Coin",
+      "category": "stablecoin",
+      "volatility_score": 1,
+      "notes": "Stablecoin used as liquidity buffer in this demo."
+    },
+    {
+      "symbol": "DOGE",
+      "name": "Dogecoin",
+      "category": "meme",
+      "volatility_score": 5,
+      "notes": "Meme asset treated as speculative in this demo."
+    }
+  ]
+}

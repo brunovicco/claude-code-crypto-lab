@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "FastAPI: crypto lab",
+      "type": "python",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["crypto_claude_lab.api:app", "--reload"],
+      "jinja": true
+    },
+    {
+      "name": "CLI: analyze sample portfolio",
+      "type": "python",
+      "request": "launch",
+      "module": "crypto_claude_lab.cli",
+      "args": ["analyze", "--portfolio-file", "data/sample_portfolio.json"]
+    }
+  ]
+}

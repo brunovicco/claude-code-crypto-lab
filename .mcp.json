@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "crypto-lab": {
+      "command": "python",
+      "args": [
+        "scripts/mcp_crypto_server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "src"
+      }
+    }
+  }
+}

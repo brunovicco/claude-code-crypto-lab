@@ -1,0 +1,36 @@
+{
+  "investor_alias": "demo-crypto-investor",
+  "base_currency": "USD",
+  "holdings": [
+    {
+      "symbol": "BTC",
+      "quantity": 0.45,
+      "average_cost_usd": 60000
+    },
+    {
+      "symbol": "ETH",
+      "quantity": 4.2,
+      "average_cost_usd": 2500
+    },
+    {
+      "symbol": "SOL",
+      "quantity": 32,
+      "average_cost_usd": 92
+    },
+    {
+      "symbol": "LINK",
+      "quantity": 180,
+      "average_cost_usd": 11
+    },
+    {
+      "symbol": "USDC",
+      "quantity": 2500,
+      "average_cost_usd": 1
+    },
+    {
+      "symbol": "DOGE",
+      "quantity": 10000,
+      "average_cost_usd": 0.08
+    }
+  ]
+}
